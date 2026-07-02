@@ -35,3 +35,18 @@
 > "Hi [Name] — Joey mentioned your fund's been leaning into industrial automation, which is the corner of the market I'm most drawn to. I spent the last three years at 19days taking companies from a blank page to signed contracts and helping Atento diligence deals. I'd love 20 minutes to learn how you're thinking about the space."
 
 That's the bar: specific, warm, earned, short.
+
+## Adam's actual voice — the default for everything (added 2026-07-02)
+Adam confirmed: **write the way he talks.** Draw the register from how he writes his own
+emails, not from generic professional polish. Characteristics observed in his own drafts:
+- **First person, plain, and direct.** Short declaratives. "He asks — it's done." "This is my bread and butter."
+- **Concrete example first, insight second.** He states what he did, then the "the trick is…" /
+  "the secret here is…" line that shows he understands *why* it worked.
+- **Honest about the edges.** Names a weaker area outright ("Admittedly my lighter area") rather
+  than papering over it — the candor is part of the credibility. Never overstate to fill a gap.
+- **Confident, a little warm, never corporate.** No hype words, no throat-clearing, no hedging.
+- **Lets a strong plain line land.** Ends on the punchy true statement instead of a formal CTA.
+
+Apply this to outreach, application answers, and note-writing by default.
+**For resumes:** same principles (tight, concrete, metric-backed, no clichés) but keep standard
+resume grammar — implied-first-person bullet fragments, not conversational prose.
