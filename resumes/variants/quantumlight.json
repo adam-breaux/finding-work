@@ -1,0 +1,105 @@
+{
+  "_comment": "QuantumLight Investment Associate / Principal cut. QuantumLight is an AI/data-driven VC (ML trained on 10B+ data points, 700k companies) hiring a relationship-heavy sourcer: founder relationships, warm intros, response/engagement rates, sourcing + evaluating, representing the fund. Their listed profiles: ex-founder, early-stage VC/scout, operator, ecosystem builder. So this variant leads with FOUNDER RELATIONSHIPS + SOURCING RECORD (Atento 14/20) + ex-founder credibility (Aeon, Agentech), and plays the AI-builder edge as native fluency with their machine-intelligence model (he built multi-agent sourcing/outreach engines himself). Per the M12/16VC lesson, the contrarian hard-tech thesis is NOT surfaced; the ~100 founder interviews are framed as network/relationship building. Deliberately written to read human: varied bullet openings, few em-dashes, no resume-cliche verbs. Built by /tailor-resume. Never fabricate.",
+  "name": "Adam Breaux",
+  "contact": "713.302.2020  |  abreaux015@gmail.com  |  linkedin.com/in/adambreaux  |  Tulsa, OK",
+  "summary": "Ex-founder and early-stage investor whose edge is founder relationships. Sourced 14 of the 20 finalists for the $100M+ VC arm of the George Kaiser Family Foundation, the most of any of its ~12 fellows, and was later brought back by the principals to diligence deals for a GP. Since then: co-founded an AI product company where the job is earning the trust of CEOs and owners, took a venture-backed startup from a blank page to its first $600K in ARR and a fully subscribed $3M seed, and sat down with roughly 100 founders and operators in the past year. Also builds production multi-agent AI systems for sourcing and outreach, so a data-driven approach to venture is familiar ground rather than a talking point.",
+  "sections": [
+    {
+      "heading": "EXPERIENCE",
+      "type": "experience",
+      "items": [
+        {
+          "title": "Co-Founder",
+          "org": "Aeon  —  bespoke AI products for industrial companies",
+          "dates": "2025 – Present",
+          "location": "",
+          "bullets": [
+            "Build bespoke AI products for mid-market energy and manufacturing companies. Own the human side of the business: finding the right executives, running discovery workshops, scoping $50K–$200K+ builds, and staying close through adoption. Every engagement starts with winning a CEO's trust.",
+            "Won a flagship engagement with a regionally top-tier upstream oil & gas operator (nine-figure budget) that began as a two-hour workshop with the COO and field engineers and ended as shipped software plus an ongoing support contract.",
+            "Interviewed roughly 100 founders and operators across energy, manufacturing, and industrials over the past year, building a working map of the sector and a first-name network of the people actually building in it."
+          ]
+        },
+        {
+          "title": "Associate — Chief of Staff to CEO / Venture Operations Lead",
+          "org": "19days  —  B2B SaaS venture studio",
+          "dates": "May 2023 – Present",
+          "location": "Tulsa, OK",
+          "bullets": [
+            "Took Agentech from a blank page to a funded company now valued around $25M: drove the thesis through a pivot into AI-powered insurance-claims servicing, hired the team, coordinated engineering, product, design, and marketing, and personally ran sales to the first $600K in ARR. Still serve as its part-time CFO and Chief of Staff. Built four companies from zero across the studio.",
+            "Owned Agentech's $3M seed end to end: wrote the investor memo, built the model and data room, seeded and worked the investor pipeline on a weekly cadence, and closed the round fast and fully subscribed. Ran the same playbook across multiple ventures, roughly $10M raised studio-wide.",
+            "Built a multi-agent sourcing engine that hunts for fit investors by geography, thesis, and stage, scores its own results, and re-searches, producing a pipeline of hundreds of enriched targets and the outreach behind the raise. Rebuilt the same architecture for sales lead generation (~500 qualified leads).",
+            "Became the person LPs call for updates: stood up the $8M fund's metrics and reporting from scratch and led the annual LP meeting end to end."
+          ]
+        },
+        {
+          "title": "Venture Fellow / Investment Diligence",
+          "org": "Atento Capital  —  VC arm of the George Kaiser Family Foundation ($100M+ fund)",
+          "dates": "Sep 2022 – Jul 2023",
+          "location": "Tulsa, OK",
+          "bullets": [
+            "Sourced 14 of 20 finalists and 4 of the 7 startups selected to pitch in Tulsa, the most of any of ~12 fellows, while screening hundreds of companies and building relationships with founders across the pipeline.",
+            "Ran screening calls, diligenced founding teams, assessed commercial viability, and presented investment theses to internal committees. Later recalled by the principals to support diligence on two Core Fund I deals, with market sizing and financial-projection review delivered directly to a GP.",
+            "Recommended against all three deals diligenced, citing scalability, market size, and a weak expansion story. All three are no longer operating."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ecosystem & Community",
+      "type": "experience",
+      "items": [
+        {
+          "title": "Founding President — starTUp (University of Tulsa VC Club)",
+          "org": "",
+          "dates": "Jan 2023 – Aug 2023",
+          "location": "",
+          "bullets": [
+            "Founded the university's first VC club, placed members as analysts on the 46VC Hurricane Venture Fund (a multi-million-dollar student/alumni fund), built a portfolio-support team doing real work for its portfolio companies, and created a 'Demystifying VC and PE' panel with local partners."
+          ]
+        },
+        {
+          "title": "Chair, Macroeconomic Committee — TU Student Investment Fund ($8M)",
+          "org": "",
+          "dates": "Jan 2023 – May 2023",
+          "location": "",
+          "bullets": [
+            "Implemented an ETF strategy and a decision-making process still in use today; made buy/sell calls on macro trends and led analysts to execute."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "EDUCATION",
+      "type": "education",
+      "items": [
+        {
+          "title": "Master of Business Administration — Finance & Entrepreneurship",
+          "org": "The University of Tulsa",
+          "dates": "Dec 2023",
+          "location": "Tulsa, OK",
+          "bullets": []
+        },
+        {
+          "title": "B.S. Exercise Science / Pre-Med",
+          "org": "The University of Tulsa  —  Division I Cross Country & Track and Field",
+          "dates": "May 2021",
+          "location": "Tulsa, OK",
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "heading": "Skills & Strengths",
+      "type": "skills",
+      "items": [
+        "Founder sourcing & relationship building; generating warm introductions",
+        "Deal screening, diligence & investment judgment (validated pass calls)",
+        "Ex-founder / 0-to-1 operator: four companies built, sales run to first revenue",
+        "Fundraising: $3M seed owned end to end; ~$10M raised across ventures",
+        "Production multi-agent AI systems for sourcing, enrichment & outreach",
+        "Financial & returns modeling (three-statement, fund TVPI / DPI / IRR)",
+        "Ecosystem building: founded a university VC club; ~100 founder interviews in the past year"
+      ]
+    }
+  ]
+}
