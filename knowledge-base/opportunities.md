@@ -57,7 +57,7 @@ Fit Score is 0–100 per `fit-criteria.md`. ⭐ = warm-intro path exists.
 | 2026-06-17 | Silverton Partners | Principal (partner-track) | Austin, TX | 78 (fit) | ❌ likely CLOSED | Filled/promoted Principals Aug-2025 → open Principal seat doubtful. Relationship target (principal@silvertonpartners.com). |
 | 2026-06-17 | Trust Ventures | Investment Analyst / Associate | Remote (occasional Austin travel) | 72 (fit) | ❌ posting CLOSED (verified) | Remote + regulated hard-tech = attractive shape, **but LinkedIn posting verified CLOSED 2026-06-17 (~2 yrs old) — the earlier "verified live" note was wrong.** No live req found. Watch for a re-post. |
 | 2026-06-17 | HOLT Ventures | VC Associate / Principal | San Antonio, TX | 72 (fit) | ⚠️ LEAD · unverified | Industrial CVC (Holt Cat) — sector bullseye. Level + live status unconfirmed. Firm-level lead. |
-| 2026-06-16 | SPLY Capital | VC Associate | Austin / Dallas TX · hybrid-able | ⭐ **100** | REVIEWING | **Adam's call — the bullseye; already in active conversation.** Contact: Tyler Williams (Co-Founder & Managing Partner, Dallas). |
+| 2026-06-16 | SPLY Capital | Chief of Staff & Apprentice (evolved from VC Associate) | Austin / Dallas TX · hybrid-able | ⭐ **100** | 🎤 **INTERVIEWING 2026-07-16** | **Adam's call — the bullseye.** Role reshaped as CoS & Apprentice to both MPs. Prep doc: `interview-prep/sply-chief-of-staff.md`. Contact: Tyler Williams (Co-Founder & Managing Partner, Dallas). |
 | 2026-06-16 | TYH Ventures | Chief of Staff to Managing Partner | Remote (FL travel a few×/mo) | 63 | NEW | Adam: "interesting." Direct to MP; IR + infra build; $70–190K + bonus. |
 | 2026-06-16 | Paperboy Ventures | Chief of Staff | Remote (US, likely) | 60 | NEW | 2nd hire; LP/investor-network + diligence research + systems/AI tooling — strong operating match. Consumer/CPG sector (off-target but he's open). |
 | 2026-06-16 | Amboy Street Ventures | Principal, Life Sciences | Remote | 55 | PASSED | Adam: "doesn't fit my interests or experience." Requires healthcare-VC pedigree he lacks. |
@@ -310,7 +310,8 @@ Fit Score is 0–100 per `fit-criteria.md`. ⭐ = warm-intro path exists.
   IT Administrator (Dallas), Software Engineer New Grad (SF)*. No investing/platform/CoS seat for Adam.
   Re-scan the Ashby board periodically — it's now machine-checkable.
 
-### SPLY Capital — VC Associate  ·  Score: 100/100 (Adam's call)  ·  Status: REVIEWING ⭐
+### SPLY Capital — Chief of Staff & Apprentice  ·  Score: 100/100 (Adam's call)  ·  Status: INTERVIEWING 🎤 ⭐
+> **2026-07-15 update:** The conversation matured into a **Chief of Staff & Apprentice** JD — direct to **both Managing Partners**, spanning executive partnership, investment support (IC, memos, diligence, LP reporting/fund ops), marketing/brand, AI & automation, and operations. Firm thesis per the JD: **AI infrastructure, advanced manufacturing, robotics, energy, defense, space, enterprise software** — a near-exact overlap with Adam's deep-tech thesis. **Interview 2026-07-16.** Full prep (bullet-by-bullet storylines + highlight stories): `interview-prep/sply-chief-of-staff.md`. Watch-items from the JD: comp listed as salary + bonus only (his floor $150–180K + equity/carry conversation), "apprentice" framing vs. his seniority, and confirming the investing voice.
 - **Source / link:** Surfaced on VC Stack / Startup&VC job boards, posted ~2026-06-08. Firm: https://splycapital.com/team · profile: https://www.preqin.com/data/profile/fund-manager/sply-capital/776870.
 - **Contact:** **Tyler Williams — Co-Founder & Managing Partner** (Dallas). Also Drew Leahy (GP), Haley Swank (CoS & Venture Partner). **Adam is already in active conversation with SPLY.**
 - **Location / model:** Texas-based (Austin / Dallas). Hub → Tulsa-compatible hybrid.

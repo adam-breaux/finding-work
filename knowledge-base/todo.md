@@ -57,7 +57,7 @@ The only one worth pursuing. Sr Associate = at his floor; full-deal-cycle owners
 
 ## 🟢 Decisions / confirms on already-scored roles
 - [ ] **GridStor** (Investment Associate, Score 70): decide with Adam whether the energy/industrial sector pull justifies pursuing a **project-finance modeling** seat outside his core. If yes → `/tailor-resume GridStor`; if no → log as sector-watch and pass.
-- [~] **SPLY Capital** (Score 100, REVIEWING): Adam already in active conversation; outreach to Tyler Williams drafted 2026-06-16. → `/tailor-resume SPLY` (VC-operator cut) + keep the thread warm. **Bullseye — don't let it go cold.**
+- [~] **SPLY Capital** (Score 100, **INTERVIEWING**): role evolved into **Chief of Staff & Apprentice** to both MPs; **interview 2026-07-16.** Prep built 2026-07-15 → `interview-prep/sply-chief-of-staff.md`. After the interview: `/log-decision SPLY` with how it went + confirm comp/equity, work-model cadence, and investing voice. **Bullseye — don't let it go cold.**
 
 ## 🔵 Pipeline housekeeping / next sweeps
 - [ ] Decide whether to add **GridStor** + **Booz Allen Ventures** as standing targets in `integrations/fund-targets.md` (currently logged as incidental finds).
